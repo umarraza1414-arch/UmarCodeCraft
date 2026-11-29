@@ -1,0 +1,42 @@
+UMARCODECRAFT – PERSONAL PORTFOLIO LICENSE
+
+Project Name: UmarCodeCraft
+Brand: By UR Labs
+Author: Muhammad Umar Raza
+
+Copyright (c) 2026 Muhammad Umar Raza.
+All Rights Reserved.
+
+1. Ownership
+
+UmarCodeCraft is an original personal portfolio project created and owned by Muhammad Umar Raza.
+
+2. Copyright Protection
+
+All rights to the source code, website design, layout, content, graphics, and original assets belong to Muhammad Umar Raza, unless otherwise stated.
+
+3. Restrictions
+
+Without prior written permission from the copyright owner, no one is allowed to:
+
+- Copy or reproduce this project.
+- Redistribute or republish the source code.
+- Modify or reuse the design or original assets.
+- Sell or commercially distribute this project.
+- Claim this project as their own work.
+
+4. Public Repository
+
+Making this repository publicly available on GitHub does not grant anyone permission to copy, modify, distribute, or commercially use this project.
+
+5. Permissions
+
+For permission to use any part of this project, please contact the copyright owner.
+
+Contact: umarraza1414@gmail.com
+
+All Rights Reserved.
+
+Muhammad Umar Raza
+Creator & Owner of UmarCodeCraft
+By UR Labs
